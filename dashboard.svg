@@ -6,10 +6,10 @@
 <text x="42" y="88" font-size="15" fill="#f4f5fa" font-weight="600" text-anchor="start" letter-spacing="0" >Emerging Technologist · AI/ML Student</text>
 <text x="42" y="110" font-size="12.5" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >Exploring AI, full-stack development and game design. Learning by</text>
 <text x="42" y="127" font-size="12.5" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >building: RAG pipelines, web apps and interactive worlds in Unity.</text>
-<text x="568" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >3</text>
+<text x="568" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >7</text>
 <text x="568" y="94" font-size="10" fill="#8f94a8" font-weight="600" text-anchor="start" letter-spacing="1.8" >CONTRIBS</text>
 <line x1="638" y1="40" x2="638" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
-<text x="652" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >1d</text>
+<text x="652" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >2d</text>
 <text x="652" y="94" font-size="10" fill="#8f94a8" font-weight="600" text-anchor="start" letter-spacing="1.8" >STREAK</text>
 <line x1="722" y1="40" x2="722" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="736" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >0</text>
@@ -18,7 +18,7 @@
 <text x="820" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >2</text>
 <text x="820" y="94" font-size="10" fill="#8f94a8" font-weight="600" text-anchor="start" letter-spacing="1.8" >REPOS</text>
 <line x1="890" y1="40" x2="890" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
-<text x="904" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >1</text>
+<text x="904" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >2</text>
 <text x="904" y="94" font-size="10" fill="#8f94a8" font-weight="600" text-anchor="start" letter-spacing="1.8" >STARS</text>
 <line x1="40" y1="140" x2="960" y2="140" stroke="#ffffff" stroke-opacity=".09"/>
 <rect x="40" y="168.0" width="3" height="18" fill="#5aa9ff"/>
@@ -42,11 +42,11 @@
 <text x="206" y="372.0" font-size="12" fill="#e4e6f2" font-weight="400" text-anchor="start" letter-spacing="0" >Unity</text>
 <line x1="645" y1="160" x2="645" y2="372" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="668" y="166" font-size="11" fill="#5aa9ff" font-weight="700" text-anchor="start" letter-spacing="2.2" >12-MONTH VELOCITY</text>
-<text x="960" y="166" font-size="10.5" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >2 active days</text>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,244.0 853.8,244.0 C862.7,244.0 871.5,252.7 880.4,244.0 C889.2,235.3 898.1,192.0 906.9,192.0 C915.8,192.0 924.6,239.7 933.5,244.0 C942.3,248.3 955.6,222.3 960.0,218.0 L960,244 L668,244 Z" fill="url(#a)"/>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,244.0 853.8,244.0 C862.7,244.0 871.5,252.7 880.4,244.0 C889.2,235.3 898.1,192.0 906.9,192.0 C915.8,192.0 924.6,239.7 933.5,244.0 C942.3,248.3 955.6,222.3 960.0,218.0" fill="none" stroke="#7cc0ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle class="pk" cx="906.9" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
-<text x="906.9090909090909" y="182.0" font-size="10.5" fill="#f4f5fa" font-weight="600" text-anchor="middle" letter-spacing="0" >2</text>
+<text x="960" y="166" font-size="10.5" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >3 active days</text>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,244.0 853.8,244.0 C862.7,244.0 871.5,247.5 880.4,244.0 C889.2,240.5 898.1,223.2 906.9,223.2 C915.8,223.2 924.6,249.2 933.5,244.0 C942.3,238.8 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,244.0 853.8,244.0 C862.7,244.0 871.5,247.5 880.4,244.0 C889.2,240.5 898.1,223.2 906.9,223.2 C915.8,223.2 924.6,249.2 933.5,244.0 C942.3,238.8 955.6,200.7 960.0,192.0" fill="none" stroke="#7cc0ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="pk" cx="960.0" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
+<text x="960.0" y="182.0" font-size="10.5" fill="#f4f5fa" font-weight="600" text-anchor="middle" letter-spacing="0" >5</text>
 <text x="668.0" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >Jan</text>
 <text x="800.7272727272727" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="middle" letter-spacing="0" >Jun</text>
 <text x="960.0" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >Dec</text>
@@ -368,8 +368,7 @@
 <rect x="751.4" y="500.1" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="751.4" y="517.4" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="751.4" y="534.8" width="14.4" height="14.4" rx="3" fill="#262029"/>
-<rect x="751.4" y="552.1" width="14.4" height="14.4" rx="3" fill="#ffe6ea" class="tw" style="animation-delay:2.81s" filter="url(#g2)"/>
-<rect class="tw" style="animation-delay:2.81s" x="746.4" y="558.7" width="24.4" height="1.2" rx=".6" fill="#ffffff" fill-opacity=".85"/>
+<rect x="751.4" y="552.1" width="14.4" height="14.4" rx="3" fill="#c23a45" class="tw" style="animation-delay:2.81s"/>
 <text x="768.7" y="436" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >Oct</text>
 <rect x="768.7" y="448.0" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="768.7" y="465.4" width="14.4" height="14.4" rx="3" fill="#262029"/>
@@ -447,6 +446,8 @@
 <rect x="942.2" y="482.7" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="942.2" y="500.1" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#6d1d34"/>
+<rect x="942.2" y="534.8" width="14.4" height="14.4" rx="3" fill="#ffe6ea" class="tw" style="animation-delay:2.13s" filter="url(#g2)"/>
+<rect class="tw" style="animation-delay:2.13s" x="937.2" y="541.4" width="24.4" height="1.2" rx=".6" fill="#ffffff" fill-opacity=".85"/>
 <text x="811" y="414" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#262029"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#6d1d34"/>
