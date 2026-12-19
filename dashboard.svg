@@ -448,6 +448,7 @@
 <rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#6d1d34"/>
 <rect x="942.2" y="534.8" width="14.4" height="14.4" rx="3" fill="#ffe6ea" class="tw" style="animation-delay:2.13s" filter="url(#g2)"/>
 <rect class="tw" style="animation-delay:2.13s" x="937.2" y="541.4" width="24.4" height="1.2" rx=".6" fill="#ffffff" fill-opacity=".85"/>
+<rect x="942.2" y="552.1" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <text x="811" y="414" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#262029"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#6d1d34"/>
