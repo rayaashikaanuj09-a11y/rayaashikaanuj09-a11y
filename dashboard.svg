@@ -6,10 +6,10 @@
 <text x="42" y="88" font-size="15" fill="#f4f5fa" font-weight="600" text-anchor="start" letter-spacing="0" >Emerging Technologist · AI/ML Student</text>
 <text x="42" y="110" font-size="12.5" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >Exploring AI, full-stack development and game design. Learning by</text>
 <text x="42" y="127" font-size="12.5" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >building: RAG pipelines, web apps and interactive worlds in Unity.</text>
-<text x="568" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >7</text>
+<text x="568" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >10</text>
 <text x="568" y="94" font-size="10" fill="#8f94a8" font-weight="600" text-anchor="start" letter-spacing="1.8" >CONTRIBS</text>
 <line x1="638" y1="40" x2="638" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
-<text x="652" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >0d</text>
+<text x="652" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >1d</text>
 <text x="652" y="94" font-size="10" fill="#8f94a8" font-weight="600" text-anchor="start" letter-spacing="1.8" >STREAK</text>
 <line x1="722" y1="40" x2="722" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="736" y="74" font-size="30" fill="#f4f5fa" font-weight="700" text-anchor="start" letter-spacing="0" >0</text>
@@ -42,14 +42,14 @@
 <text x="206" y="372.0" font-size="12" fill="#e4e6f2" font-weight="400" text-anchor="start" letter-spacing="0" >Unity</text>
 <line x1="645" y1="160" x2="645" y2="372" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="668" y="166" font-size="11" fill="#5aa9ff" font-weight="700" text-anchor="start" letter-spacing="2.2" >12-MONTH VELOCITY</text>
-<text x="960" y="166" font-size="10.5" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >3 active days</text>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,244.0 853.8,244.0 C862.7,244.0 871.5,247.5 880.4,244.0 C889.2,240.5 898.1,223.2 906.9,223.2 C915.8,223.2 924.6,249.2 933.5,244.0 C942.3,238.8 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,244.0 853.8,244.0 C862.7,244.0 871.5,247.5 880.4,244.0 C889.2,240.5 898.1,223.2 906.9,223.2 C915.8,223.2 924.6,249.2 933.5,244.0 C942.3,238.8 955.6,200.7 960.0,192.0" fill="none" stroke="#7cc0ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle class="pk" cx="960.0" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
-<text x="960.0" y="182.0" font-size="10.5" fill="#f4f5fa" font-weight="600" text-anchor="middle" letter-spacing="0" >5</text>
-<text x="668.0" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >Jan</text>
-<text x="800.7272727272727" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="middle" letter-spacing="0" >Jun</text>
-<text x="960.0" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >Dec</text>
+<text x="960" y="166" font-size="10.5" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >4 active days</text>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,246.2 853.8,244.0 C862.7,241.8 871.5,231.0 880.4,231.0 C889.2,231.0 898.1,250.5 906.9,244.0 C915.8,237.5 924.6,192.0 933.5,192.0 C942.3,192.0 955.6,235.3 960.0,244.0 L960,244 L668,244 Z" fill="url(#a)"/>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,244.0 747.6,244.0 C756.5,244.0 765.3,244.0 774.2,244.0 C783.0,244.0 791.9,244.0 800.7,244.0 C809.6,244.0 818.4,244.0 827.3,244.0 C836.1,244.0 845.0,246.2 853.8,244.0 C862.7,241.8 871.5,231.0 880.4,231.0 C889.2,231.0 898.1,250.5 906.9,244.0 C915.8,237.5 924.6,192.0 933.5,192.0 C942.3,192.0 955.6,235.3 960.0,244.0" fill="none" stroke="#7cc0ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="pk" cx="933.5" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
+<text x="933.4545454545455" y="182.0" font-size="10.5" fill="#f4f5fa" font-weight="600" text-anchor="middle" letter-spacing="0" >8</text>
+<text x="668.0" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >Feb</text>
+<text x="800.7272727272727" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="middle" letter-spacing="0" >Jul</text>
+<text x="960.0" y="260" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >Jan</text>
 <text x="668" y="296" font-size="11" fill="#5aa9ff" font-weight="700" text-anchor="start" letter-spacing="2.2" >CODE COMPOSITION</text>
 <rect x="668.0" y="306" width="253.1" height="8" rx="2" fill="#5aa9ff"/>
 <rect x="923.1" y="306" width="19.8" height="8" rx="2" fill="#ff5a4a"/>
@@ -447,7 +447,8 @@
 <rect x="942.2" y="465.4" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="942.2" y="482.7" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <rect x="942.2" y="500.1" width="14.4" height="14.4" rx="3" fill="#262029"/>
-<rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#262029"/>
+<rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#ff5a52" class="tw" style="animation-delay:1.76s" filter="url(#g2)"/>
+<rect x="942.2" y="534.8" width="14.4" height="14.4" rx="3" fill="#262029"/>
 <text x="811" y="414" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#262029"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#6d1d34"/>
@@ -456,4 +457,4 @@
 <rect x="887" y="404" width="12" height="12" rx="3" fill="#ffe6ea"/>
 <text x="908" y="414" font-size="10" fill="#8f94a8" font-weight="400" text-anchor="start" letter-spacing="0" >More</text>
 <line x1="40" y1="586" x2="960" y2="586" stroke="#ffffff" stroke-opacity=".09"/>
-</svg>
+<text x="40" y="614" font-size="11" fill="#5aa9ff" font-weight="700" text-anchor="start" letter-spacing="2.2" >PROJECTS</text></svg>
